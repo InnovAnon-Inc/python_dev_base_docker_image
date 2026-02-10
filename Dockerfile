@@ -11,7 +11,8 @@ RUN apt-get update                             \
 &&  rm -rf /var/lib/apt/lists/*
 
 RUN pip install --no-cache-dir -U \
-&&  pip install --no-cache-dir    \
+    pip                           \
+&&  pip install --no-cache-dir -U \
     build                         \
     cython                        \
     setuptools                    \
